@@ -719,7 +719,7 @@ body>header.top,body>section{max-width:1680px!important}
     <div class="cbody">
       <div id="cartList"></div>
       <form id="ordForm" novalidate>
-        <div class="cty"><label>יישוב *<input name="city" id="cty" autocomplete="off" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ctyL"></label><ul id="ctyL" role="listbox" aria-label="יישובים" hidden></ul><button type="button" class="zch" id="zCh" data-zopen hidden>שינוי</button></div>
+        <div class="cty"><label>עיר *<input name="city" id="cty" autocomplete="off" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ctyL"></label><ul id="ctyL" role="listbox" aria-label="ערים" hidden></ul><button type="button" class="zch" id="zCh" data-zopen hidden>שינוי</button></div>
         <div class="zmsg" id="zMsg" role="status" hidden></div>
         <label class="lst">רחוב ומספר בית *<input name="street" autocomplete="street-address" required></label>
         <label class="lem">מייל *<input name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" required aria-describedby="emErr"></label>
@@ -1454,7 +1454,7 @@ const bzE=()=>{const x=document.getElementById("ordForm").elements.bizid,d=x.val
 const MAIL_URL="https://script.google.com/macros/s/AKfycbxNZrCrppR3SJio5h2DEEfa3ELmTg47-y1W5pAJ7m2B_ugBnG9PQyty6Hjf59CPGSREkA/exec";let lastMail="",noP=Promise.resolve(0);
 document.getElementById("ordForm").addEventListener("submit",e=>{
   e.preventDefault();const f=e.target, v=k=>f.elements[k].value.trim(), err=document.getElementById("ordErr");
-  const miss=[["city","יישוב"],["street","רחוב ומספר בית"],["email","מייל"],["name","שם מלא"],["phone","טלפון"]].filter(([k])=>!v(k)&&!(pkAll()&&(k==="city"||k==="street"))).map(x=>x[1]);
+  const miss=[["city","עיר"],["street","רחוב ומספר בית"],["email","מייל"],["name","שם מלא"],["phone","טלפון"]].filter(([k])=>!v(k)&&!(pkAll()&&(k==="city"||k==="street"))).map(x=>x[1]);
   const ph=v("phone").replace(/[^0-9+]/g,"");
   if(miss.length){err.textContent="חסר: "+miss.join(", ");err.hidden=false;firstF();return;}
   if(emE(true)){goF("email");showF(document.getElementById("emErr"));return;}
