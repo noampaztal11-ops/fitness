@@ -1597,8 +1597,13 @@ html body .hdr .acts .wai svg{width:11px!important;height:11px!important}
 html body .hdr .telw{display:flex!important;flex:0 0 auto!important}
 html body .hdr .acts .tel{font-size:10.5px!important;font-weight:600!important;padding:3px 7px!important;border-radius:6px!important;position:relative}
 html body .hdr .acts .tel::after{content:"";position:absolute;inset:-9px 0}
-html body .hdr .acts .tel svg,html body .hdr .acts .tel .lbl,html body .hdr .trust{display:none!important}
-@media(max-width:520px){html body .hdr em.br{display:table!important;margin:2px 0 0!important;font-size:9px!important}html body .hdr .acts{gap:4px!important}}
+html body .hdr .acts .tel svg{display:none!important}
+html body .hdr .acts .tel>span{text-align:center;line-height:1.2}
+html body .hdr .acts .tel .lbl{display:block!important;font-size:9.5px!important;line-height:1.2!important}
+html body .hdr .trust{display:block!important;font-size:10px!important}
+@media(max-width:520px){html body .hdr em.br{display:table!important;margin:2px 0 0!important;font-size:9px!important}html body .hdr .acts{display:grid!important;gap:2px 4px!important}html body .hdr .telw{display:contents!important}html body .hdr .trust{font-size:9.5px!important;line-height:1.2}}
+@media(max-width:389px){html body .hdr .trust{font-size:8.5px!important}}
+@media(max-width:345px){html body .hdr .brand img{display:none}}
 </style>
 </body>
 </html>
